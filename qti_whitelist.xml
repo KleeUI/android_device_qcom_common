@@ -94,7 +94,6 @@
     <hidden-api-whitelisted-app package="com.android.contacts" />
     <hidden-api-whitelisted-app package="com.android.exchange" />
     <hidden-api-whitelisted-app package="com.android.soundrecorder" />
-    <hidden-api-whitelisted-app package="com.android.camera2" />
     <hidden-api-whitelisted-app package="org.codeaurora.gallery" />
     <hidden-api-whitelisted-app package="com.example.connmgr" />
     <hidden-api-whitelisted-app package="com.android.email" />
